@@ -1,0 +1,325 @@
+accelerate==1.13.0
+aiohappyeyeballs==2.6.2
+aiohttp==3.13.5
+aiosignal==1.4.0
+annotated-types==0.7.0
+anyio==4.13.0
+appnope==0.1.4 ; sys_platform == 'darwin'
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+arrow==1.4.0
+astroid==3.3.11
+asttokens==3.0.1
+async-lru==2.3.0
+async-timeout==4.0.3 ; python_full_version < '3.11'
+attrs==26.1.0
+awscrt==0.32.2
+babel==2.18.0
+beautifulsoup4==4.14.3
+black==25.1.0
+bleach==6.3.0
+blis==1.3.3
+boto3==1.43.14
+botocore==1.43.14
+bottleneck==1.6.0
+catalogue==2.0.10
+certifi==2026.5.20
+cffi==2.0.0
+cfgv==3.5.0
+charset-normalizer==3.4.7
+click==8.4.1
+cloudpathlib==0.24.0
+colorama==0.4.6 ; sys_platform == 'win32'
+coloredlogs==15.0.1 ; platform_machine == 'x86_64' and sys_platform == 'darwin'
+comm==0.2.3
+confection==1.3.3
+contourpy==1.3.2 ; python_full_version < '3.11'
+contourpy==1.3.3 ; python_full_version >= '3.11'
+coverage==7.14.0
+cryptography==48.0.0
+cuda-bindings==13.2.0 ; sys_platform == 'linux'
+cuda-pathfinder==1.5.4 ; sys_platform == 'linux'
+cuda-toolkit==13.0.2 ; sys_platform == 'linux'
+cycler==0.12.1
+cymem==2.0.13
+dataclasses-json==0.6.7
+datasets==4.8.5
+db-dtypes==1.6.0
+debugpy==1.8.20
+decorator==5.3.1
+defusedxml==0.7.1
+dill==0.4.1
+distlib==0.4.0
+distro==1.9.0
+docstring-parser==0.18.0
+exceptiongroup==1.3.1 ; python_full_version < '3.11'
+executing==2.2.1
+fastjsonschema==2.21.2
+filelock==3.29.0
+flake8==7.3.0
+flatbuffers==25.12.19
+fonttools==4.63.0
+fqdn==1.5.1
+frozenlist==1.8.0
+fsspec==2026.2.0
+ghp-import==2.1.0
+gliner==0.2.26
+gliner-spacy==0.0.11
+gliner2==1.3.1
+glirel==1.2.1
+google-api-core==2.30.3
+google-api-python-client==2.196.0
+google-auth==2.53.0
+google-auth-httplib2==0.4.0
+google-cloud-aiplatform==1.153.1
+google-cloud-bigquery==3.41.0
+google-cloud-core==2.6.0
+google-cloud-modelarmor==0.6.0
+google-cloud-resource-manager==1.17.0
+google-cloud-storage==3.10.1
+google-crc32c==1.8.0
+google-genai==2.6.0
+google-resumable-media==2.9.0
+googleapis-common-protos==1.75.0
+greenlet==3.5.1 ; platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'
+grpc-google-iam-v1==0.14.4
+grpcio==1.80.0
+grpcio-status==1.80.0
+h11==0.16.0
+hf-xet==1.5.0 ; platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
+httpcore==1.0.9
+httplib2==0.31.2
+httpx==0.28.1
+httpx-sse==0.4.3
+huggingface-hub==0.35.3
+humanfriendly==10.0 ; platform_machine == 'x86_64' and sys_platform == 'darwin'
+icd-mappings==0.4.0
+identify==2.6.19
+idna==3.16
+importlib-resources==5.13.0
+iniconfig==2.3.0
+ipykernel==7.2.0
+ipython==8.39.0 ; python_full_version < '3.11'
+ipython==9.0.2 ; python_full_version >= '3.11'
+ipython-pygments-lexers==1.1.1 ; python_full_version >= '3.11'
+ipywidgets==8.1.8
+isoduration==20.11.0
+isort==6.1.0
+jedi==0.20.0
+jinja2==3.1.6
+jiter==0.15.0
+jmespath==1.1.0
+joblib==1.5.3
+json-repair==0.59.10
+json5==0.14.0
+jsonpatch==1.33
+jsonpointer==3.1.1
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter-client==8.8.0
+jupyter-core==5.9.1
+jupyter-events==0.12.1
+jupyter-lsp==2.3.1
+jupyter-server==2.18.2
+jupyter-server-terminals==0.5.4
+jupyterlab==4.5.7
+jupyterlab-pygments==0.3.0
+jupyterlab-server==2.28.0
+jupyterlab-widgets==3.0.16
+kiwisolver==1.5.0
+langchain-aws==1.0.0
+langchain-classic==1.0.7
+langchain-community==0.4.1
+langchain-core==1.4.0
+langchain-experimental==0.4.0
+langchain-google-community==3.0.1
+langchain-google-vertexai==3.1.1
+langchain-huggingface==1.2.2
+langchain-mistralai==1.1.4
+langchain-neo4j==0.6.0
+langchain-ollama==1.0.0
+langchain-openai==1.2.2
+langchain-protocol==0.0.15
+langchain-text-splitters==1.1.2
+langsmith==0.8.5
+lark==1.3.1
+loguru==0.7.3
+markdown==3.10.2
+markdown-it-py==4.2.0
+markupsafe==3.0.3
+marshmallow==3.26.2
+matplotlib==3.10.9
+matplotlib-inline==0.2.2
+mccabe==0.7.0
+mdurl==0.1.2
+mergedeep==1.3.4
+mistune==3.2.1
+mkdocs==1.6.1
+mkdocs-get-deps==0.2.2
+mpmath==1.3.0
+multidict==6.7.1
+multiprocess==0.70.19
+murmurhash==1.0.15
+mypy-extensions==1.1.0
+nbclient==0.10.4
+nbconvert==7.17.1
+nbformat==5.10.4
+neo4j==5.28.2
+neo4j-graphrag==1.16.1
+neo4j-rust-ext==5.28.2.1
+neomodel==5.5.3
+nest-asyncio==1.6.0
+networkx==3.4.2 ; python_full_version < '3.11'
+networkx==3.6.1 ; python_full_version >= '3.11'
+nltk==3.9.4
+nodeenv==1.10.0
+notebook==7.5.6
+notebook-shim==0.2.4
+numexpr==2.14.1
+numpy==2.2.6 ; python_full_version < '3.11'
+numpy==2.3.4 ; python_full_version >= '3.11'
+nvidia-cublas==13.1.1.3 ; sys_platform == 'linux'
+nvidia-cuda-cupti==13.0.85 ; sys_platform == 'linux'
+nvidia-cuda-nvrtc==13.0.88 ; sys_platform == 'linux'
+nvidia-cuda-runtime==13.0.96 ; sys_platform == 'linux'
+nvidia-cudnn-cu13==9.20.0.48 ; sys_platform == 'linux'
+nvidia-cufft==12.0.0.61 ; sys_platform == 'linux'
+nvidia-cufile==1.15.1.6 ; sys_platform == 'linux'
+nvidia-curand==10.4.0.35 ; sys_platform == 'linux'
+nvidia-cusolver==12.0.4.66 ; sys_platform == 'linux'
+nvidia-cusparse==12.6.3.3 ; sys_platform == 'linux'
+nvidia-cusparselt-cu13==0.8.1 ; sys_platform == 'linux'
+nvidia-nccl-cu13==2.29.7 ; sys_platform == 'linux'
+nvidia-nvjitlink==13.0.88 ; sys_platform == 'linux'
+nvidia-nvshmem-cu13==3.4.5 ; sys_platform == 'linux'
+nvidia-nvtx==13.0.85 ; sys_platform == 'linux'
+ollama==0.6.2
+onnxruntime==1.23.2 ; platform_machine == 'x86_64' and sys_platform == 'darwin'
+onnxruntime==1.24.3 ; (python_full_version < '3.11' and platform_machine != 'x86_64') or (python_full_version < '3.11' and sys_platform != 'darwin')
+onnxruntime==1.26.0 ; (python_full_version >= '3.11' and platform_machine != 'x86_64') or (python_full_version >= '3.11' and sys_platform != 'darwin')
+openai==2.38.0
+orjson==3.11.9 ; platform_python_implementation != 'PyPy'
+overrides==7.7.0 ; python_full_version < '3.12'
+packaging==26.2
+pandas==2.3.3
+pandocfilters==1.5.1
+parso==0.8.7
+pathspec==1.1.1
+patsy==1.0.2
+peft==0.19.1
+pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
+pillow==12.2.0
+platformdirs==4.9.6
+pluggy==1.6.0
+pre-commit==4.6.0
+preshed==3.0.13
+prometheus-client==0.25.0
+prompt-toolkit==3.0.52
+propcache==0.5.2
+proto-plus==1.28.0
+protobuf==6.33.6
+psutil==7.2.2
+ptyprocess==0.7.0 ; os_name != 'nt' or (sys_platform != 'emscripten' and sys_platform != 'win32')
+pure-eval==0.2.3
+pyarrow==22.0.0
+pyasn1==0.6.3
+pyasn1-modules==0.4.2
+pycodestyle==2.14.0
+pycparser==3.0 ; implementation_name != 'PyPy'
+pydantic==2.13.4
+pydantic-core==2.46.4
+pydantic-settings==2.14.1
+pyflakes==3.4.0
+pygments==2.20.0
+pylint==3.3.6
+pyparsing==3.3.2
+pypdf==6.12.1
+pytest==8.4.2
+pytest-cov==4.1.0
+python-dateutil==2.9.0.post0
+python-discovery==1.3.1
+python-dotenv==1.1.0
+python-json-logger==4.1.0
+pytz==2026.2
+pywinpty==3.0.3 ; (os_name == 'nt' and platform_machine != 'x86_64') or (os_name == 'nt' and sys_platform != 'darwin')
+pyyaml==6.0.3
+pyyaml-env-tag==1.1
+pyzmq==27.1.0
+referencing==0.37.0
+regex==2026.5.9
+requests==2.34.2
+requests-toolbelt==1.0.0
+rfc3339-validator==0.1.4
+rfc3986-validator==0.1.1
+rfc3987-syntax==1.1.0
+rich==15.0.0
+rpds-py==0.30.0
+s3transfer==0.17.0
+safetensors==0.7.0
+scienceplots==2.2.1
+scikit-learn==1.6.1
+scipy==1.15.3 ; python_full_version < '3.11'
+scipy==1.17.1 ; python_full_version >= '3.11'
+seaborn==0.13.2
+send2trash==2.1.0
+sentence-transformers==5.7.0
+sentencepiece==0.2.1
+seqeval==1.2.2
+setuptools==81.0.0
+shapely==2.1.2
+shellingham==1.5.4
+six==1.17.0
+smart-open==7.6.1
+sniffio==1.3.1
+soupsieve==2.8.4
+spacy==3.8.14
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+sqlalchemy==2.0.50
+srsly==2.5.3
+stack-data==0.6.3
+statsmodels==0.14.6
+sympy==1.14.0
+tabulate==0.10.0
+tenacity==9.1.4
+terminado==0.18.1
+thinc==8.3.13
+threadpoolctl==3.6.0
+tiktoken==0.13.0
+tinycss2==1.4.0
+tokenizers==0.22.2
+tomli==2.4.1 ; python_full_version <= '3.11'
+tomlkit==0.15.0
+torch==2.2.2 ; platform_machine == 'x86_64' and sys_platform == 'darwin'
+torch==2.12.0 ; platform_machine != 'x86_64' or sys_platform != 'darwin'
+tornado==6.5.5
+tqdm==4.67.1
+traitlets==5.15.0
+transformers==4.57.6
+triton==3.7.0 ; sys_platform == 'linux'
+typer==0.15.2
+types-pyyaml==6.0.12.20260518
+typing-extensions==4.15.0
+typing-inspect==0.9.0
+typing-inspection==0.4.2
+tzdata==2026.2
+uri-template==1.3.0
+uritemplate==4.2.0
+urllib3==2.7.0
+uuid-utils==0.16.0
+validators==0.35.0
+virtualenv==21.3.3
+wasabi==1.1.3
+watchdog==6.0.0
+wcwidth==0.7.0
+weasel==1.0.0
+webcolors==25.10.0
+webencodings==0.5.1
+websocket-client==1.9.0
+websockets==16.0
+widgetsnbextension==4.0.15
+win32-setctime==1.2.0 ; sys_platform == 'win32'
+wrapt==2.2.1
+xxhash==3.7.0
+yarl==1.24.2
+zstandard==0.25.0

@@ -1,0 +1,90 @@
+services:
+  neo4j_notes:
+    container_name: neo4j_notes
+    image: neo4j:5.26.5-community
+    restart: unless-stopped
+    ports:
+      - ${NEO4J_HTTP_PORT_DISCHARGE:-7475}:7474
+      - ${NEO4J_BOLT_PORT_DISCHARGE:-7688}:7687
+    environment:
+      - NEO4J_AUTH=${NEO4J_USERNAME:-neo4j}/${NEO4J_PASSWORD:-neo4j_password}
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_apoc_import_file_use__neo4j__config=true
+      - NEO4J_PLUGINS=["apoc", "graph-data-science"]
+    volumes:
+      - ./neo4j_db/dumps:/dumps
+      - ./neo4j_discharge_db/data:/data
+      - ./neo4j_discharge_db/logs:/logs
+      - ./neo4j_discharge_db/import:/var/lib/neo4j/import
+      - ./neo4j_discharge_db/plugins:/plugins
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "wget --no-verbose --tries=1 --spider http://localhost:7474 || exit 1",
+        ]
+      interval: 1s
+      timeout: 120s
+      retries: 110
+      start_period: 10s
+
+  neo4j_raw:
+    container_name: neo4j_raw
+    image: neo4j:5.26.5-community
+    restart: unless-stopped
+    ports:
+      - ${NEO4J_HTTP_PORT_RAW:-7476}:7474
+      - ${NEO4J_BOLT_PORT_RAW:-7689}:7687
+    environment:
+      - NEO4J_AUTH=${NEO4J_USERNAME:-neo4j}/${NEO4J_PASSWORD:-neo4j_password}
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_apoc_import_file_use__neo4j__config=true
+      - NEO4J_PLUGINS=["apoc", "graph-data-science"]
+    volumes:
+      - ./neo4j_raw_db/dumps:/dumps
+      - ./neo4j_raw_db/data:/data
+      - ./neo4j_raw_db/logs:/logs
+      - ./neo4j_raw_db/import:/var/lib/neo4j/import
+      - ./neo4j_raw_db/plugins:/plugins
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "wget --no-verbose --tries=1 --spider http://localhost:7474 || exit 1",
+        ]
+      interval: 1s
+      timeout: 120s
+      retries: 110
+      start_period: 10s
+
+  neo4j_secid:
+    container_name: neo4j_secid
+    image: neo4j:5.26.5-community
+    restart: unless-stopped
+    ports:
+      - ${NEO4J_HTTP_PORT_SECID:-7477}:7474
+      - ${NEO4J_BOLT_PORT_SECID:-7690}:7687
+    environment:
+      - NEO4J_AUTH=${NEO4J_USERNAME:-neo4j}/${NEO4J_PASSWORD:-neo4j_password}
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_apoc_import_file_use__neo4j__config=true
+      - NEO4J_PLUGINS=["apoc", "graph-data-science"]
+    volumes:
+      - ./neo4j_secid_db/dumps:/dumps
+      - ./neo4j_secid_db/data:/data
+      - ./neo4j_secid_db/logs:/logs
+      - ./neo4j_secid_db/import:/var/lib/neo4j/import
+      - ./neo4j_secid_db/plugins:/plugins
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "wget --no-verbose --tries=1 --spider http://localhost:7474 || exit 1",
+        ]
+      interval: 1s
+      timeout: 120s
+      retries: 110
+      start_period: 10s

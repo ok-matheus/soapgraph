@@ -1,0 +1,131 @@
+[project]
+
+name = "soapgraph"
+version = "0.2.0"
+description = "Structure-aware SOAP note generation from discharge notes with graph-based retrieval."
+authors = [{ name = "Matheus Alves" }]
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "python-dotenv (==1.1.0)",
+  "scikit-learn (==1.6.1)",
+  "tqdm (==4.67.1)",
+  "typer (==0.15.2)",
+  "jupyterlab (>=4.3.0,<5.0.0)",
+  "notebook (>=7.3.3,<8.0.0)",
+  "torch (>=2.6.0,<3.0.0); sys_platform != 'darwin' or platform_machine != 'x86_64'",
+  "torch (==2.2.*); sys_platform == 'darwin' and platform_machine == 'x86_64'",
+  # onnxruntime (via gliner) stopped shipping macOS x86_64 wheels after 1.23.2
+  "onnxruntime (<=1.23.2); sys_platform == 'darwin' and platform_machine == 'x86_64'",
+  "loguru (>=0.7.3,<0.8.0)",
+  "matplotlib (>=3.10.1,<4.0.0)",
+  "mkdocs (>=1.6.1,<2.0.0)",
+  "huggingface-hub (>=0.30.1,<=0.35.3)",
+  "ipython (>=8.34.0,<9.0.3)",
+  "pydantic>=2.11.3,<3.0.0",
+  "db-dtypes (>=1.4.2,<2.0.0)",
+  "neomodel[extras,rust-driver-ext] (>=5.4.5,<6.0.0)",
+  "neo4j-rust-ext (>=5.28.1.0,<6.0.4.0)",
+  "neo4j (>=5.28.1,<6.0.4)",
+  "pandas (>=2.2.3,<3.0.0)",
+  "numpy (>=1.26.4,<=2.3.4)",
+  "langchain-community (>=0.3.23,<=0.4.1)",
+  "langchain-ollama (<=1.0.0)",
+  "openai (>=2.5.0,<3.0.0)",
+  "accelerate (>=1.10.1,<2.0.0)",
+  "sentencepiece (>=0.2.1,<0.3.0)",
+  "ollama (>=0.6.0,<0.7.0)",
+  "langchain-experimental (<=0.4.0)",
+  "seaborn (>=0.13.2,<0.14.0)",
+  "icd-mappings (>=0.4.0,<0.5.0)",
+  "nltk (>=3.9.2,<4.0.0)",
+  "gliner-spacy (>=0.0.11,<0.0.12)",
+  "datasets (>=4.3.0,<5.0.0)",
+  "glirel (>=1.2.1,<2.0.0)",
+  "gliner (>=0.2.22,<0.3.0)",
+  "gliner2>=1.0.2,<2.0.0",
+  "langchain-openai (>=1.0.3,<2.0.0)",
+  "langchain-neo4j (>=0.6.0,<0.7.0)",
+  "langchain-google-vertexai (>=3.0.0, <=3.1.1)",
+  "langchain-google-community (>=3.0.0,<=3.0.1)",
+  "google-cloud-aiplatform (>=1.127.0,<2.0.0)",
+  "langchain-aws (>=0.2.35,<=1.0.0)",
+  "boto3 (>=1.28.91,<2.0.0)",
+  "botocore[crt] (>=1.42.8,<2.0.0)",
+  "scienceplots (>=2.2.0,<3.0.0)",
+  "langchain-huggingface (>=1.2.0,<2.0.0)",
+  "ipywidgets (>=8.1.8,<9.0.0)",
+  "langchain-mistralai (>=1.1.1,<2.0.0)",
+  "statsmodels (>=0.14.6,<0.15.0)",
+  "sentence-transformers>=5.7.0",
+  "transformers (>=4.57.6,<4.58.0)",
+  "tiktoken>=0.13.0",
+  "scipy>=1.15.3",
+]
+
+
+[project.optional-dependencies]
+dev = [
+  "flake8 (>=7.2.0,<8.0.0)",
+  "isort (>=6.0.1,<7.0.0)",
+  "pre-commit (>=4.2.0,<5.0.0)",
+  "pytest (>=8.3.5,<9.0.0)",
+  "black (==25.1.0)",
+  "pylint (==3.3.6)",
+  "networkx (>=3.4.2,<4.0.0)",
+  "pytest-cov (>=4.1.0,<5.0.0)",
+  "scienceplots (>=2.1.1,<3.0.0)",
+]
+
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+package = false
+
+[tool.setuptools.packages]
+find = { include = ["soapgraph*"] }
+
+[tool.pylint.format]
+max-line-length = 120
+
+[tool.pylint.master]
+ignore = "tests,data,docs,examples,venv,build,dist,notebooks"
+
+[tool.pylint.messages_control]
+max-line-length = 120
+disable = "missing-docstring,broad-exception-caught,line-too-long,duplicate-code,too-many-locals"
+fail-on = "E,F,I,R"
+
+[tool.isort]
+profile = "black"
+known_first_party = ["soapgraph"]
+force_sort_within_sections = true
+
+[tool.black]
+line-length = 120
+extend-exclude = '''
+
+(
+  /(
+      \.eggs
+    | \.git
+    | \.hg
+    | \.mypy_cache
+    | \.tox
+    | \.venv
+    | _build
+    | notebooks
+    | buck-out
+    | build
+    | dist
+  )/
+)
+'''
+
+[dependency-groups]
+dev = [
+    "tabulate>=0.10.0",
+]

@@ -1,0 +1,22 @@
+font.family:            serif
+font.serif:             Latin Modern Roman, CMU Serif, DejaVu Serif
+mathtext.fontset:       cm
+font.size:              10
+axes.labelsize:         10
+axes.titlesize:         10
+legend.fontsize:        9
+xtick.labelsize:        9
+ytick.labelsize:        9
+axes.grid:              True
+grid.linestyle:         :
+grid.alpha:             0.5
+axes.spines.top:        False
+axes.spines.right:      False
+xtick.top:              False
+ytick.right:            False
+lines.linewidth:        1.2
+lines.markersize:       4
+savefig.dpi:            300
+savefig.bbox:           standard
+savefig.pad_inches:     0
+figure.constrained_layout.use: True
