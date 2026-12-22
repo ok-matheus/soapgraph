@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the dissertation below."
+title: "SOAPGraph"
+abstract: "Structure-aware SOAP note generation from discharge notes with graph-based retrieval."
+type: software
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/ok-matheus/soapgraph"
+authors:
+  - family-names: Alves
+    given-names: Matheus da Silva
+    affiliation: Universidade Federal de Minas Gerais
+keywords:
+  - SOAP notes
+  - clinical text generation
+  - retrieval-augmented generation
+  - GraphRAG
+  - MIMIC-IV
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's dissertation"
+  title: "Structure-Aware Medical SOAP Notes Using Graph-Based Retrieval-Augmented Generation"
+  authors:
+    - family-names: Alves
+      given-names: Matheus da Silva
+  institution:
+    name: Universidade Federal de Minas Gerais
+  year: 2026
+  month: 11
+references:
+  - type: dataset
+    title: "MedSecId: A Corpus for Clinical Section Identification"
+    authors:
+      - family-names: Landes
+        given-names: Paul
+      - family-names: Patel
+        given-names: Kunal
+      - family-names: Huang
+        given-names: Sean S.
+      - family-names: Webb
+        given-names: Adam
+      - family-names: Di Eugenio
+        given-names: Barbara
+      - family-names: Caragea
+        given-names: Cornelia
+    doi: 10.5281/zenodo.7150451
+    year: 2022
