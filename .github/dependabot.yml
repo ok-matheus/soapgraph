@@ -1,0 +1,10 @@
+# Dependencies are pinned so the dissertation's results can be reproduced, so routine version bumps are turned off
+# (open-pull-requests-limit: 0). Security updates still open pull requests, as long as "Dependabot security updates"
+# is enabled under Settings > Code security.
+version: 2
+updates:
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
